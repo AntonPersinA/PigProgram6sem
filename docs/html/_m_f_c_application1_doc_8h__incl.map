@@ -1,0 +1,37 @@
+<map id="MFCApplication1Doc.h" name="MFCApplication1Doc.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="274,5,431,32"/>
+<area shape="rect" id="Node000002" href="$_distribution_8h.html" title=" " alt="" coords="34,229,132,256"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="272,24,201,31,125,42,60,58,36,69,20,82,11,97,8,114,10,133,17,151,38,187,63,217,57,219,33,190,12,153,5,134,3,114,6,96,16,78,33,64,58,53,124,36,201,26,276,21"/>
+<area shape="rect" id="Node000005" href="$_sample_8h.html" title=" " alt="" coords="150,155,227,181"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="291,34,252,53,232,66,215,82,199,110,192,140,188,138,194,108,210,78,228,62,249,48,296,31"/>
+<area shape="rect" id="Node000008" href="$_chi2_histogram_8h.html" title=" " alt="" coords="30,80,149,107"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="305,35,152,78,150,73,308,30"/>
+<area shape="rect" id="Node000009" href="$_sample_bernulli_8h.html" title=" " alt="" coords="225,80,344,107"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="343,31,308,70,305,67,339,34"/>
+<area shape="rect" id="Node000010" href="$_sample_table_8h.html" title=" " alt="" coords="368,80,475,107"/>
+<area shape="poly" id="edge13_Node000001_Node000010" title=" " alt="" coords="365,30,402,69,397,69,364,35"/>
+<area shape="rect" id="Node000011" href="$_c_xi_param_dlg_8h.html" title=" " alt="" coords="499,80,611,107"/>
+<area shape="poly" id="edge15_Node000001_Node000011" title=" " alt="" coords="388,30,508,74,503,75,388,35"/>
+<area shape="rect" id="Node000013" href="$_enums_8h.html" title=" " alt="" coords="668,155,741,181"/>
+<area shape="poly" id="edge21_Node000001_Node000013" title=" " alt="" coords="431,16,528,19,634,28,684,36,728,46,764,60,788,78,794,88,795,98,786,117,768,134,746,149,744,144,765,130,782,114,790,97,789,90,784,82,761,65,726,51,683,41,633,33,527,24,432,22"/>
+<area shape="rect" id="Node000014" href="$_c_power_param_dlg_8h.html" title=" " alt="" coords="636,80,773,107"/>
+<area shape="poly" id="edge18_Node000001_Node000014" title=" " alt="" coords="414,30,630,75,626,77,414,35"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="14,304,72,331"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="78,255,60,292,55,289,74,258"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="96,304,150,331"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="91,254,112,290,106,290,89,259"/>
+<area shape="poly" id="edge5_Node000005_Node000002" title=" " alt="" coords="168,184,116,222,112,218,172,180"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="156,229,221,256"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="190,180,191,215,186,213,187,184"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="245,229,305,256"/>
+<area shape="poly" id="edge7_Node000005_Node000007" title=" " alt="" coords="204,179,251,219,246,220,203,184"/>
+<area shape="poly" id="edge10_Node000008_Node000002" title=" " alt="" coords="91,105,87,214,82,213,87,109"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="107,105,162,144,157,146,107,110"/>
+<area shape="poly" id="edge12_Node000009_Node000005" title=" " alt="" coords="266,109,219,147,216,143,270,106"/>
+<area shape="poly" id="edge14_Node000010_Node000005" title=" " alt="" coords="379,109,242,153,240,148,383,106"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="526,155,624,181"/>
+<area shape="poly" id="edge16_Node000011_Node000012" title=" " alt="" coords="560,105,570,141,565,139,557,110"/>
+<area shape="poly" id="edge17_Node000011_Node000013" title=" " alt="" coords="581,105,667,147,662,147,581,110"/>
+<area shape="poly" id="edge19_Node000014_Node000012" title=" " alt="" coords="684,106,612,149,610,144,679,108"/>
+<area shape="poly" id="edge20_Node000014_Node000013" title=" " alt="" coords="706,105,707,141,702,137,703,109"/>
+</map>

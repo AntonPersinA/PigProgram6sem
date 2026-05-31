@@ -1,0 +1,7 @@
+<map id="ConsoleView::SetPowerParams" name="ConsoleView::SetPowerParams">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,214,57"/>
+<area shape="rect" id="Node000002" href="$_enums_8h.html#a32da460c301276cc4b512e0b913ea441" title=" " alt="" coords="321,5,414,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,31,307,24,302,25,215,36"/>
+<area shape="rect" id="Node000003" href="$class_console_view.html#a04f5e1cd9e211cbbf00e55ec9cb17710" title=" " alt="" coords="262,56,473,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="214,52,249,57,244,58,214,57"/>
+</map>

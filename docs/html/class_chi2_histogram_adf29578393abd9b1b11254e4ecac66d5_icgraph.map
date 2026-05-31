@@ -1,0 +1,19 @@
+<map id="Chi2Histogram::Chi2Histogram" name="Chi2Histogram::Chi2Histogram">
+<area shape="rect" id="Node000001" title=" " alt="" coords="483,113,686,139"/>
+<area shape="rect" id="Node000002" href="$class_chi2_histogram.html#a24734bac4a902937c69fc26baec06d51" title=" " alt="" coords="5,151,209,178"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="467,138,210,159,209,154,469,133"/>
+<area shape="rect" id="Node000003" href="$class_chi2_histogram.html#ab1d03500df400bbaf61348d06156cb06" title=" " alt="" coords="5,11,209,38"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="556,102,503,62,470,42,434,27,374,14,312,9,252,9,199,13,197,8,252,4,313,3,375,9,436,22,472,37,506,57,561,102"/>
+<area shape="rect" id="Node000004" href="$class_chi2_histogram.html#a99c3e8478bb3f110f4f56cf4fb476a64" title=" " alt="" coords="257,37,434,63"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="523,108,390,67,391,61,528,107"/>
+<area shape="rect" id="Node000005" href="$class_chi2_histogram.html#a88cfece927ac2b3075d139284b863fc6" title=" " alt="" coords="21,62,193,89"/>
+<area shape="poly" id="edge10_Node000001_Node000005" title=" " alt="" coords="466,116,193,87,193,82,469,112"/>
+<area shape="rect" id="Node000006" href="$class_chi2_histogram.html#a1607c51571f53e89abe8434532c863a1" title=" " alt="" coords="257,189,435,215"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="529,144,391,191,390,185,523,145"/>
+<area shape="rect" id="Node000007" href="$class_chi2_histogram.html#ade6339049f32be49bde3f4fccbadd1bb" title=" " alt="" coords="21,227,193,254"/>
+<area shape="poly" id="edge9_Node000001_Node000007" title=" " alt="" coords="560,149,506,194,472,214,436,230,374,245,310,253,248,254,193,252,193,247,248,249,310,247,373,240,434,225,469,210,503,190,555,151"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="239,40,210,38,208,33,244,38"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="239,62,194,69,192,64,244,60"/>
+<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="239,186,197,181,197,176,244,185"/>
+<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="247,218,193,229,193,224,242,219"/>
+</map>

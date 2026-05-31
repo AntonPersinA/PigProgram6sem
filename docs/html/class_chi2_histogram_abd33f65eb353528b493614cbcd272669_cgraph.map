@@ -1,0 +1,13 @@
+<map id="Chi2Histogram::CalcChi" name="Chi2Histogram::CalcChi">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,29,169,56"/>
+<area shape="rect" id="Node000002" href="$probdist_8cpp.html#a3957290ed30bb34447f2c91b13a4bb80" title=" " alt="" coords="217,29,265,56"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="169,40,204,42,199,43,169,45"/>
+<area shape="rect" id="Node000003" href="$probdist_8cpp.html#a8da0a1147414633b15071e4a4ff26f4c" title=" " alt="" coords="313,29,358,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="265,40,300,42,295,43,266,45"/>
+<area shape="poly" id="edge3_Node000003_Node000003" title=" " alt="" coords="318,28,315,20,317,11,324,5,336,3,348,5,355,14,350,13,345,10,336,8,327,10,322,14,321,20,323,30"/>
+<area shape="rect" id="Node000004" href="$probdist_8cpp.html#aee71680af97b738b1d3229fc456dbe46" title=" " alt="" coords="533,29,589,56"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="359,40,520,42,515,43,359,45"/>
+<area shape="rect" id="Node000005" href="$probdist_8cpp.html#a057182f4550235a515069a2ca156b3b2" title=" " alt="" coords="406,55,485,81"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="359,45,394,56,388,55,358,50"/>
+<area shape="poly" id="edge6_Node000005_Node000004" title=" " alt="" coords="485,57,515,53,520,52,485,62"/>
+</map>
