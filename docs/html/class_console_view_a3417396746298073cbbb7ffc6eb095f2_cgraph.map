@@ -1,9 +1,0 @@
-<map id="ConsoleView::SetModel" name="ConsoleView::SetModel">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,167,57"/>
-<area shape="rect" id="Node000002" href="$_enums_8h.html#a32da460c301276cc4b512e0b913ea441" title=" " alt="" coords="268,5,361,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="166,32,255,25,250,26,167,38"/>
-<area shape="rect" id="Node000003" href="$class_console_view.html#a57ca13807e546cf38f0b0911da7ccf0c" title=" " alt="" coords="215,56,414,83"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="167,50,202,56,197,57,167,56"/>
-<area shape="rect" id="Node000004" href="$class_console_view.html#ac619e7b6087d4766ab0241564e30a247" title=" " alt="" coords="462,56,638,83"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="415,67,449,69,444,69,415,72"/>
-</map>

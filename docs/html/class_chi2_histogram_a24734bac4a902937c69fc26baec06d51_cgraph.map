@@ -1,8 +1,0 @@
-<map id="Chi2Histogram::Chi2Histogram" name="Chi2Histogram::Chi2Histogram">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,209,32"/>
-<area shape="rect" id="Node000002" href="$class_chi2_histogram.html#adf29578393abd9b1b11254e4ecac66d5" title=" " alt="" coords="483,5,686,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="209,16,468,16,467,21,209,21"/>
-<area shape="rect" id="Node000003" href="$class_chi2_histogram.html#a1607c51571f53e89abe8434532c863a1" title=" " alt="" coords="257,31,435,57"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="209,27,244,33,239,33,209,32"/>
-<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="435,32,465,31,470,31,436,37"/>
-</map>

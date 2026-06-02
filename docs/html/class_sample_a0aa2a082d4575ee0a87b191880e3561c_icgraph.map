@@ -1,7 +1,0 @@
-<map id="Sample::GetGenerator" name="Sample::GetGenerator">
-<area shape="rect" id="Node000001" title=" " alt="" coords="221,31,372,57"/>
-<area shape="rect" id="Node000002" href="$class_sample_bernulli.html#a999e025ec3b01eb446be04742276083b" title=" " alt="" coords="5,5,173,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="203,33,173,32,173,26,208,33"/>
-<area shape="rect" id="Node000003" href="$class_sample_table.html#accd3a442f5f053a9f95a45ad0420738b" title=" " alt="" coords="11,56,167,83"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="203,55,167,62,167,57,208,55"/>
-</map>
