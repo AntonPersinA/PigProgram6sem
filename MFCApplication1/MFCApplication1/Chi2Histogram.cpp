@@ -1,8 +1,18 @@
 
 #include "pch.h"
 
+#ifdef MFC_PROJECT
+
 #include "Chi2Histogram.h"
 #include "probdist.h"
+
+#else
+
+#include "../MFCApplication1/Chi2Histogram.h"
+#include "../MFCApplication1/probdist.h"
+
+#endif
+
 
 Chi2Histogram::Chi2Histogram()
     : m_empiricalFreq(nullptr)

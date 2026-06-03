@@ -1,5 +1,14 @@
 #pragma once
+
+#ifdef MFC_PROJECT
+
 #include "Sample.h"
+
+#else
+
+#include "../MFCApplication1/Sample.h"
+
+#endif
 
 class SampleBernulli : public Sample
 {

@@ -1,5 +1,15 @@
 #include "pch.h"
+
+#ifdef MFC_PROJECT
+
 #include "Sample.h"
+
+#else
+
+#include "../MFCApplication1/Sample.h"
+
+#endif
+
 
 Sample::Sample(const Sample& other)
     : m_size(other.m_size)

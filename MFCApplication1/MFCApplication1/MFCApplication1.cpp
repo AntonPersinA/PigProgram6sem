@@ -48,40 +48,9 @@ CMFCApplication1App::CMFCApplication1App() noexcept
 CMFCApplication1App theApp;
 
 
-// Инициализация CMFCApplication1App
-#include <iostream>
-#include <string>
-#include "View.h"
 BOOL CMFCApplication1App::InitInstance()
 {
-    // Создаём консоль
-    AllocConsole();
-    FILE* f;
-    freopen_s(&f, "CONOUT$", "w", stdout);
-    freopen_s(&f, "CONIN$", "r", stdin);
-
-    std::cout << "========================================" << std::endl;
-    std::cout << "  Введите 'MFC' для запуска графического режима" << std::endl;
-    std::cout << "  или нажмите Enter для выхода" << std::endl;
-    std::cout << "========================================" << std::endl;
-    std::cout << "> ";
-
-    std::string input;
-    std::getline(std::cin, input);
-
-    // Если ввели не "MFC" - выходим
-    if (input != "MFC" && input != "mfc")
-    {
-        ConsoleView view;
-        view.Run();
-        FreeConsole();
-        PostQuitMessage(0);
-        return TRUE;  // Завершаем программу, MFC не запускается
-    }
-
-    // Закрываем консоль перед запуском MFC
-    FreeConsole();
-
+    
     CWinAppEx::InitInstance();
 
     EnableTaskbarInteraction(FALSE);

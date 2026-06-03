@@ -1,5 +1,15 @@
 #include "pch.h"
+
+#ifdef MFC_PROJECT
+
 #include "Distribution.h"
+
+#else
+
+#include "../MFCApplication1/Distribution.h"
+
+#endif
+
 
 Distribution::Distribution()
     : m_p(0.5)

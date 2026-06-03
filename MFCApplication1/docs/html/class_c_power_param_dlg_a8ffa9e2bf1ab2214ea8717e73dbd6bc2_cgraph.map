@@ -1,0 +1,11 @@
+<map id="CPowerParamDlg::DoDataExchange" name="CPowerParamDlg::DoDataExchange">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,47,243,73"/>
+<area shape="rect" id="Node000002" href="$class_c_power_param_dlg.html#a6827f45bbc73d12fe609be800911b8e8" title=" " alt="" coords="291,5,489,48"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="235,43,278,40,272,42,236,49"/>
+<area shape="rect" id="Node000004" href="$class_c_power_param_dlg.html#a2ef4f144af802d6940d78457b363faf3" title=" " alt="" coords="291,72,488,115"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="236,71,279,79,273,79,236,77"/>
+<area shape="rect" id="Node000003" href="$_enums_8h.html#aede152dfe9166ed5e9dfc3369ba986cb" title=" " alt="" coords="537,13,630,40"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="489,24,524,26,519,27,490,29"/>
+<area shape="rect" id="Node000005" href="$_enums_8h.html#a32da460c301276cc4b512e0b913ea441" title=" " alt="" coords="537,80,630,107"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="489,91,524,93,519,93,489,96"/>
+</map>

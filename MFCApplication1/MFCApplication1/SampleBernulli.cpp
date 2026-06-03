@@ -1,5 +1,15 @@
 #include "pch.h"
+
+
+#ifdef MFC_PROJECT
+
 #include "SampleBernulli.h"
+
+#else
+
+#include "../MFCApplication1/SampleBernulli.h"
+
+#endif
 
 SampleBernulli::SampleBernulli()
     : Sample()

@@ -1,0 +1,8 @@
+<map id="SampleBernulli::SampleBernulli" name="SampleBernulli::SampleBernulli">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,5,209,32"/>
+<area shape="rect" id="Node000002" href="$class_sample.html#a48a4cf559a1ff65b7d4776c262236e27" title=" " alt="" coords="508,5,625,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="209,16,493,16,492,21,209,21"/>
+<area shape="rect" id="Node000003" href="$class_sample_bernulli.html#a63c304c428f18865a3d836f0ce70b395" title=" " alt="" coords="257,31,460,57"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="209,26,244,32,238,32,209,32"/>
+<area shape="poly" id="edge3_Node000003_Node000002" title=" " alt="" coords="460,29,490,28,495,27,460,34"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="SampleTable" name="SampleTable">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,180,102,207"/>
+<area shape="rect" id="Node000002" href="$class_sample.html" title=" " alt="" coords="21,104,86,131"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="56,144,56,180,51,179,51,147"/>
+<area shape="rect" id="Node000003" href="$class_distribution.html" title=" " alt="" coords="10,5,97,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="55,45,56,104,51,103,52,50"/>
+</map>

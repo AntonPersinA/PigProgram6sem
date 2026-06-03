@@ -8,6 +8,13 @@
 #define PCH_H
 
 // Добавьте сюда заголовочные файлы для предварительной компиляции
+#ifdef MFC_PROJECT
 #include "framework.h"
+
+
+#else
+#include <iostream>
+
+#endif
 
 #endif //PCH_H

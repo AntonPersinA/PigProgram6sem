@@ -1,5 +1,15 @@
 #include "pch.h"
+
+#ifdef MFC_PROJECT
+
 #include "SampleTable.h"
+
+#else
+
+#include "../MFCApplication1/SampleTable.h"
+
+#endif
+
 #include <chrono>
 
 SampleTable::SampleTable()

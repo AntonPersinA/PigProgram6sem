@@ -1,6 +1,7 @@
 ﻿// CDialogBin.cpp: файл реализации
 //
 
+
 #include "pch.h"
 #include "MFCApplication1.h"
 #include "afxdialogex.h"

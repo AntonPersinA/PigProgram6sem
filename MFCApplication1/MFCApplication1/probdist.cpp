@@ -3,7 +3,7 @@
 //
 
 #include "pch.h"
-#include "probdist.h"
+#include "../MFCApplication1/probdist.h"
 #include <cmath>
 
 const double Eps = 1e-15;

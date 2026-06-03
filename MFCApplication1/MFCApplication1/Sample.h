@@ -1,5 +1,13 @@
 #pragma once
+#ifdef MFC_PROJECT
+
 #include "Distribution.h"
+
+#else
+
+#include "../MFCApplication1/Distribution.h"
+
+#endif
 
 #include <random>
 #include <chrono>

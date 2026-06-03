@@ -3,5 +3,6 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
+  <Project Path="ConsoleApplication1/ConsoleApplication1.vcxproj" Id="b671d8ce-67f5-4bbc-81be-dfc75585fd72" />
   <Project Path="MFCApplication1/MFCApplication1.vcxproj" />
 </Solution>

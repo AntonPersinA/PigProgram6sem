@@ -1,6 +1,16 @@
 #pragma once
+#ifdef MFC_PROJECT
+
 #include "Sample.h"
 #include "Distribution.h"
+
+#else
+
+#include "../MFCApplication1/Sample.h"
+#include "../MFCApplication1/Distribution.h"
+
+#endif
+
 
 class Chi2Histogram
 {
