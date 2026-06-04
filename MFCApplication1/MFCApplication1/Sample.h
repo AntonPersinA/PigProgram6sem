@@ -12,10 +12,11 @@
 #include <random>
 #include <chrono>
 
+
 class Sample
 {
 public:
-    Sample() : m_size(0), m_pData(nullptr) {}
+    Sample(std::mt19937& gen);
     virtual ~Sample() { delete[] m_pData; }
     Sample(const Sample& other);
     Sample& operator=(const Sample& other);
@@ -32,15 +33,11 @@ public:
     void SetSize(int size);
     void AllocateData();
 
-    static std::mt19937& GetGenerator()
-    {
-        static std::mt19937 gen(static_cast<unsigned int>(
-            std::chrono::steady_clock::now().time_since_epoch().count()));
-        return gen;
-    }
+    std::mt19937& GetGenerator() { return m_gen; }
 
 protected:
-    int* m_pData;
-    int m_size;
-    Distribution m_distribution;
+    std::mt19937& m_gen;
+    int* m_pData{};
+    int m_size{};
+    Distribution m_distribution{};
 };

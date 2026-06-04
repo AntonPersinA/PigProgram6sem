@@ -38,5 +38,6 @@ public:
 	int m_nBin_max;
 	int m_nStep;
 	double m_alpha;
+	int m_N_p_val;
 	GenerationMethod m_method;
 };

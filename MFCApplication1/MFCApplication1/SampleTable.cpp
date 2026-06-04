@@ -12,13 +12,13 @@
 
 #include <chrono>
 
-SampleTable::SampleTable()
-    : Sample()
+SampleTable::SampleTable(std::mt19937& gen)
+    : Sample(gen)
 {
 }
 
-SampleTable::SampleTable(int size, const Distribution& dist)
-    : Sample()
+SampleTable::SampleTable(int size, const Distribution& dist, std::mt19937& gen)
+    : Sample(gen)
 {
     m_size = size;
     m_distribution = dist;

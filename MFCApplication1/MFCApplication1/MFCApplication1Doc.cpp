@@ -31,8 +31,8 @@ CMFCApplication1Doc::CMFCApplication1Doc() noexcept
     , N_bin(100)
     , N_p_val(10000)
     , Alpha(0.05)
-    , BinN_min(10)
-    , BinN_max(1010)
+    , BinN_min(50)
+    , BinN_max(300)
     , BinN_step(50)
     , m_currentMethod(GenerationMethod::Bernoulli)
     , m_displayMode(DisplayMode::Binomial)
@@ -129,6 +129,8 @@ void CMFCApplication1Doc::MoveFrom(CMFCApplication1Doc&& other) noexcept
     other.m_power = nullptr;
 }
 
+std::mt19937 CMFCApplication1Doc::m_gen(static_cast<unsigned int>(
+    std::chrono::steady_clock::now().time_since_epoch().count()));
 
 CMFCApplication1Doc::CMFCApplication1Doc(const CMFCApplication1Doc& other)
     : CDocument()
@@ -182,10 +184,10 @@ BOOL CMFCApplication1Doc::OnNewDocument()
 
     switch (m_currentMethod) {
     case GenerationMethod::Bernoulli:
-        m_pSample = new SampleBernulli(100, m_distribution);
+        m_pSample = new SampleBernulli(100, m_distribution, m_gen);
         break;
     case GenerationMethod::InverseFunction:
-        m_pSample = new SampleTable(100, m_distribution);
+        m_pSample = new SampleTable(100, m_distribution, m_gen);
         break;
     }
 
@@ -217,10 +219,10 @@ void CMFCApplication1Doc::OnModelDialog()
 
         switch (m_currentMethod) {
         case GenerationMethod::Bernoulli:
-            m_pSample = new SampleBernulli(sampleSize, m_distribution);
+            m_pSample = new SampleBernulli(sampleSize, m_distribution, m_gen);
             break;
         case GenerationMethod::InverseFunction:
-            m_pSample = new SampleTable(sampleSize, m_distribution);
+            m_pSample = new SampleTable(sampleSize, m_distribution, m_gen);
             break;
         }
 
@@ -272,10 +274,10 @@ void CMFCApplication1Doc::OnXiSetParam()
 
         switch (m_currentMethod) {
         case GenerationMethod::Bernoulli:
-            m_pSample = new SampleBernulli(N_bin, m_distribution);
+            m_pSample = new SampleBernulli(N_bin, m_distribution, m_gen);
             break;
         case GenerationMethod::InverseFunction:
-            m_pSample = new SampleTable(N_bin, m_distribution);
+            m_pSample = new SampleTable(N_bin, m_distribution, m_gen);
             break;
         }
 
@@ -328,6 +330,7 @@ void CMFCApplication1Doc::OnPowerSet()
     dlg.m_nBin_max = BinN_max;
     dlg.m_nStep = BinN_step;
     dlg.m_method = m_currentMethod;
+    dlg.m_N_p_val = N_p_val;
 
     if (dlg.DoModal() == IDOK)
     {
@@ -338,14 +341,15 @@ void CMFCApplication1Doc::OnPowerSet()
         BinN_max = dlg.m_nBin_max;
         BinN_step = dlg.m_nStep;
         m_currentMethod = dlg.m_method;
+        N_p_val = dlg.m_N_p_val;
 
         delete m_pSample;
         switch (m_currentMethod) {
         case GenerationMethod::Bernoulli:
-            m_pSample = new SampleBernulli(N_bin, m_distribution);
+            m_pSample = new SampleBernulli(N_bin, m_distribution, m_gen);
             break;
         case GenerationMethod::InverseFunction:
-            m_pSample = new SampleTable(N_bin, m_distribution);
+            m_pSample = new SampleTable(N_bin, m_distribution, m_gen);
             break;
         }
 
@@ -370,11 +374,10 @@ void CMFCApplication1Doc::GeneratePowerFromN()
 
     m_power = new double[GetPowerNPoints()];
 
-    const int PowerPrecision = 200;
     for (int i = 0; i < GetPowerNPoints(); ++i) {
         int reject_cnt = 0;
         m_pSample->SetSize(BinN_min + i*BinN_step);
-        for (int j = 0; j < PowerPrecision; ++j) {
+        for (int j = 0; j < N_p_val; ++j) {
             m_pSample->Simulate();
             m_histogram.SetData(m_pSample, m_nullDistribution);
             m_histogram.MergeBins();
@@ -383,7 +386,7 @@ void CMFCApplication1Doc::GeneratePowerFromN()
                 ++reject_cnt;
             }
         }
-        m_power[i] = (double)reject_cnt / (double)PowerPrecision;
+        m_power[i] = (double)reject_cnt / (double)N_p_val;
     }
 }
 

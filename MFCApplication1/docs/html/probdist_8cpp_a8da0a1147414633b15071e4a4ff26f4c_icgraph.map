@@ -1,10 +1,14 @@
 <map id="CHI" name="CHI">
-<area shape="rect" id="Node000001" title=" " alt="" coords="313,31,358,57"/>
-<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="350,14,345,11,336,9,327,11,322,15,321,22,323,32,318,29,315,22,317,13,324,6,336,4,348,7,355,16"/>
-<area shape="rect" id="Node000002" href="$probdist_8cpp.html#a3957290ed30bb34447f2c91b13a4bb80" title=" " alt="" coords="217,5,265,32"/>
-<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="295,34,265,28,265,22,300,34"/>
-<area shape="rect" id="Node000004" href="$probdist_8cpp.html#a0709e4e541f2ef03ce952c7ba273e1e0" title=" " alt="" coords="217,56,265,83"/>
-<area shape="poly" id="edge4_Node000001_Node000004" title=" " alt="" coords="300,54,266,66,265,60,295,54"/>
-<area shape="rect" id="Node000003" href="$class_chi2_histogram.html#abd33f65eb353528b493614cbcd272669" title=" " alt="" coords="5,5,169,32"/>
-<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="199,19,169,21,168,16,204,18"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="615,31,660,57"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="651,14,647,11,637,9,628,11,624,15,622,22,625,32,620,29,617,22,619,13,626,6,637,4,649,7,656,16"/>
+<area shape="rect" id="Node000002" href="$probdist_8cpp.html#a3957290ed30bb34447f2c91b13a4bb80" title=" " alt="" coords="518,5,567,32"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="597,34,567,28,567,22,602,34"/>
+<area shape="rect" id="Node000006" href="$probdist_8cpp.html#a0709e4e541f2ef03ce952c7ba273e1e0" title=" " alt="" coords="518,56,567,83"/>
+<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="602,54,567,66,566,60,597,54"/>
+<area shape="rect" id="Node000003" href="$class_chi2_histogram.html#abd33f65eb353528b493614cbcd272669" title=" " alt="" coords="307,5,470,32"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="500,19,471,21,470,16,506,18"/>
+<area shape="rect" id="Node000004" href="$_console_application1_8cpp.html#a91592fe64ef859b98f03adf82c529f7d" title=" " alt="" coords="103,5,259,32"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="289,19,260,21,259,16,294,18"/>
+<area shape="rect" id="Node000005" href="$_console_application1_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,55,32"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="85,20,56,21,55,16,89,17"/>
 </map>

@@ -72,13 +72,16 @@
 #define ID_POWER_REGEN                  32810
 #define ID_POWER_SET                    32811
 #define ID_REGEN_POWER                  32812
+#define ID_BUTTON32813                  32813
+#define ID_BUTTON32815                  32815
+#define ID_BUTTON32818                  32818
 
 // Next default values for new objects
 // 
 #ifdef APSTUDIO_INVOKED
 #ifndef APSTUDIO_READONLY_SYMBOLS
 #define _APS_NEXT_RESOURCE_VALUE        320
-#define _APS_NEXT_COMMAND_VALUE         32813
+#define _APS_NEXT_COMMAND_VALUE         32819
 #define _APS_NEXT_CONTROL_VALUE         1014
 #define _APS_NEXT_SYMED_VALUE           310
 #endif

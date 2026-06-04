@@ -1,0 +1,21 @@
+<map id="gen" name="gen">
+<area shape="rect" id="Node000001" title=" " alt="" coords="729,68,771,95"/>
+<area shape="rect" id="Node000002" href="$class_sample.html#a0aa2a082d4575ee0a87b191880e3561c" title=" " alt="" coords="529,68,681,95"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="710,81,681,84,681,79,716,81"/>
+<area shape="rect" id="Node000003" href="$class_sample_bernulli.html#a999e025ec3b01eb446be04742276083b" title=" " alt="" coords="314,31,481,57"/>
+<area shape="poly" id="edge10_Node000001_Node000003" title=" " alt="" coords="712,66,680,59,578,46,482,43,482,38,578,40,681,53,717,66"/>
+<area shape="rect" id="Node000007" href="$class_sample_table.html#accd3a442f5f053a9f95a45ad0420738b" title=" " alt="" coords="320,107,475,133"/>
+<area shape="poly" id="edge11_Node000001_Node000007" title=" " alt="" coords="717,96,681,109,628,118,574,123,476,125,476,120,574,117,628,113,680,104,712,97"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="512,65,475,61,476,55,517,65"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="517,98,473,109,472,103,512,98"/>
+<area shape="rect" id="Node000004" href="$_console_application1_8cpp.html#a91592fe64ef859b98f03adf82c529f7d" title=" " alt="" coords="106,5,262,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="296,33,263,31,263,25,301,32"/>
+<area shape="rect" id="Node000006" href="$_console_application1_8cpp.html#a145bfda42dd72eee8b8a07c1b39de063" title=" " alt="" coords="103,56,266,83"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="296,56,267,62,266,57,301,55"/>
+<area shape="rect" id="Node000005" href="$_console_application1_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,56,55,83"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="121,39,104,47,56,63,54,58,102,41,126,36"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="85,71,56,72,54,67,89,68"/>
+<area shape="rect" id="Node000008" href="$_console_application1_8cpp.html#afb448c41dcd23319566f809e0a0c1aec" title=" " alt="" coords="112,107,256,133"/>
+<area shape="poly" id="edge8_Node000007_Node000008" title=" " alt="" coords="302,120,257,123,257,117,307,120"/>
+<area shape="poly" id="edge9_Node000008_Node000005" title=" " alt="" coords="121,102,102,97,55,81,55,75,104,92,126,101"/>
+</map>

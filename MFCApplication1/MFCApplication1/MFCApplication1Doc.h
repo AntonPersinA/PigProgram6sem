@@ -8,6 +8,10 @@
 #include "CPowerParamDlg.h"
 #include "Enums.h"
 
+#include <random>
+#include <chrono>
+
+
 class CMFCApplication1Doc : public CDocument
 {
 protected:
@@ -54,10 +58,10 @@ public:
     }
 
 
+    static std::mt19937 m_gen;
+
     void GenerateXiPValues();
     void GeneratePowerFromN();
-
-
 
 
     Distribution* GetNullDistribution() { return &m_nullDistribution; }
@@ -66,13 +70,6 @@ public:
     int GetNPVal() const { return N_p_val; }
 
     const double* GetXiPLevels() const { return m_p_levels; }
-
-    void SetModelParams(double p1, int k1, int n_bin, GenerationMethod method);
-    void RegenerateSample();
-    void SetHypothesisParams(double p0, int k0, double p1, int k1, int n_bin, int n_p_val, GenerationMethod method);
-    void GeneratePValues();
-    void SetPowerParams(double p0, int k0, double p1, int k1,
-        int n_min, int n_max, int n_step, double alpha, GenerationMethod method);
 
 
 #ifdef SHARED_HANDLERS
@@ -85,19 +82,20 @@ private:
     void MoveFrom(CMFCApplication1Doc&& other) noexcept;
     void Free();
 
+
     Distribution m_nullDistribution; // распределения H_0
     Distribution m_distribution; // распределения H_1
     Sample* m_pSample;
     Chi2Histogram m_histogram;
 
 
-    double* m_p_levels;  // массив p-values
-    double* m_power;  // массив power
+    double* m_p_levels{};  // массив p-values
+    double* m_power{};  // массив power
     int N_bin = 100; // Bin(p_0, k_0) sample size
     int N_p_val = 10000; // p-value sample array size
 
-    double Alpha; // уровень значимости
-    int BinN_min, BinN_max, BinN_step;
+    double Alpha{}; // уровень значимости
+    int BinN_min{}, BinN_max{}, BinN_step{};
 
     GenerationMethod m_currentMethod; // текущий метод генерации (0 или 1)
     DisplayMode m_displayMode = IntToDisplayMode(0); // 0 - Binomial, 1 - Xi_sq p-value histogram

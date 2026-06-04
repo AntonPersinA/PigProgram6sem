@@ -9,6 +9,7 @@ var class_c_power_param_dlg =
     [ "m_k0", "class_c_power_param_dlg.html#a3cef34ed45259f9be361e3eebdc5a88a", null ],
     [ "m_k1", "class_c_power_param_dlg.html#a58613dba1e01022aa132656c6bdf2ab7", null ],
     [ "m_method", "class_c_power_param_dlg.html#ab92bdd26df6aaef78ffd43c53601178d", null ],
+    [ "m_N_p_val", "class_c_power_param_dlg.html#a611114be41dadc4b52f6d440c6ac38c1", null ],
     [ "m_nBin_max", "class_c_power_param_dlg.html#a64c8981a27bc776f884b841f4d8a4107", null ],
     [ "m_nBin_min", "class_c_power_param_dlg.html#a972fc941d467dee596ba914a87635c85", null ],
     [ "m_nStep", "class_c_power_param_dlg.html#a96c312b554a8ea6f8839462d97ad3430", null ],

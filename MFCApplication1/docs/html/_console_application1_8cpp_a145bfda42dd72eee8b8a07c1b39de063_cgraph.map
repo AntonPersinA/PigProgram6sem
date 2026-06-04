@@ -1,0 +1,20 @@
+<map id="HowTo_SampleBernoulli" name="HowTo_SampleBernoulli">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,107,169,133"/>
+<area shape="rect" id="Node000002" href="$class_sample.html#a39875370eaab5d5a5b46449e7bc5cc38" title=" " alt="" coords="239,5,362,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="107,104,155,73,216,42,235,36,230,39,218,46,158,78,110,108"/>
+<area shape="rect" id="Node000003" href="$class_sample.html#a25a0d21887d0d22e176e9b4fa557cd2e" title=" " alt="" coords="240,56,360,83"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="145,104,228,85,224,89,148,108"/>
+<area shape="rect" id="Node000004" href="$_console_application1_8cpp.html#adff5a702bcafb0f7a9022299ad4c4569" title=" " alt="" coords="261,107,340,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="169,117,247,119,243,121,170,123"/>
+<area shape="rect" id="Node000005" href="$class_sample.html#a8bd5fc4b9575522159490ab39d145d6c" title=" " alt="" coords="241,157,360,184"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="146,131,229,152,224,154,147,137"/>
+<area shape="rect" id="Node000006" href="$class_sample_bernulli.html#a999e025ec3b01eb446be04742276083b" title=" " alt="" coords="217,208,384,235"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="109,131,158,162,218,194,235,202,230,202,216,198,155,167,108,137"/>
+<area shape="rect" id="Node000007" href="$class_sample.html#a343b2a797d21300a09f3d081ed340499" title=" " alt="" coords="434,157,582,184"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="358,205,433,189,438,188,359,210"/>
+<area shape="rect" id="Node000008" href="$_sample_8h.html#ae8de261cfacb1706ee265822e66b2c20" title=" " alt="" coords="631,233,674,260"/>
+<area shape="poly" id="edge7_Node000006_Node000008" title=" " alt="" coords="385,225,618,244,613,245,384,230"/>
+<area shape="rect" id="Node000009" href="$class_sample.html#a0aa2a082d4575ee0a87b191880e3561c" title=" " alt="" coords="432,259,583,285"/>
+<area shape="poly" id="edge8_Node000006_Node000009" title=" " alt="" coords="358,233,438,254,433,254,358,238"/>
+<area shape="poly" id="edge9_Node000009_Node000008" title=" " alt="" coords="584,256,613,253,619,253,584,261"/>
+</map>

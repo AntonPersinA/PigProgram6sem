@@ -246,7 +246,7 @@ void CMFCApplication1View::DrawBinomialHistogram(CDC* pDC)
 
     Distribution* pDist = pDoc->GetDistribution();
     CString title;
-    title.Format(_T("Гистограмма биномиального распределения (n=%d, p=%.2f, N=%d)"),
+    title.Format(_T("Гистограмма биномиального распределения (k=%d, p=%.2f, N=%d)"),
         pDist->GetNumTries(), pDist->GetP(), sampleSize);
     pDC->TextOut(leftMargin + chartWidth / 2 - 180, topMargin - 35, title);
     pDC->SelectObject(&niceFont);
@@ -471,9 +471,10 @@ void CMFCApplication1View::DrawPValueHistogram(CDC* pDC)
 
     Distribution* pH0 = pDoc->GetNullDistribution();
     CString title;
-    title.Format(_T("Эмпирическая функция распределения p-value (H₀: n=%d, p=%.2f, N=%d)"),
+    title.Format(_T("Эмпирическая функция распределения p-value (H₁: k=%d, p=%.2f, H₀: k=%d, p=%.2f, N=%d)"),
+        pDoc->GetAltDistribution()->GetNumTries(), pDoc->GetAltDistribution()->GetP(),
         pH0->GetNumTries(), pH0->GetP(), size);
-    pDC->TextOut(leftMargin + chartWidth / 2 - 180, topMargin - 35, title);
+    pDC->TextOut(leftMargin + chartWidth / 2 - 270, topMargin - 35, title);
 
     // Легенда
     pDC->SelectObject(&font);
@@ -521,27 +522,63 @@ void CMFCApplication1View::DrawPowerNCurve(CDC* pDC)
         return;
     }
 
-    // Параметры рисования
-    CRect clientRect;
-    GetClientRect(&clientRect);
+    // Коррекция мощности, если мощность меньше уровня значимости/2
+    double* correctedPower = new double[points];
+    bool hasCorrection = false;
+
+    for (int i = 0; i < points; ++i) {
+        if (power[i] < alpha/2) {
+            correctedPower[i] = alpha/2;
+            hasCorrection = true;
+        }
+        else {
+            correctedPower[i] = power[i];
+        }
+    }
+
 
     int leftMargin = 70;
     int rightMargin = 40;
     int topMargin = 60;
     int bottomMargin = 80;
 
+    // Если была корректировка, выводим предупреждение
+    if (hasCorrection) {
+        CFont warningFont;
+        LOGFONT lf = { 0 };
+        lf.lfHeight = 12;
+        lf.lfWeight = FW_BOLD;
+        _tcscpy_s(lf.lfFaceName, _T("Segoe UI"));
+        warningFont.CreateFontIndirect(&lf);
+        CFont* pOldFont = pDC->SelectObject(&warningFont);
+
+        pDC->SetTextColor(RGB(255, 0, 0));
+        CString warning;
+        warning.Format(_T("ВНИМАНИЕ: Мощность для некоторых точек оказалась меньше alpha/2=%.3f! ")
+            _T("График скорректирован (мощность приравнена к alpha/2)."), alpha/2);
+        pDC->TextOut(10, topMargin - 60, warning);
+        pDC->SetTextColor(RGB(0, 0, 0));
+        pDC->SelectObject(pOldFont);
+        warningFont.DeleteObject();
+    }
+
+    // Параметры рисования
+    CRect clientRect;
+    GetClientRect(&clientRect);
+
     int chartWidth = clientRect.Width() - leftMargin - rightMargin;
     int chartHeight = clientRect.Height() - topMargin - bottomMargin;
 
     if (chartWidth < 50 || chartHeight < 50) {
         pDC->TextOut(10, 10, _T("Окно слишком маленькое"));
+        delete[] correctedPower;
         return;
     }
 
     // Находим максимальную мощность (макс 1)
     double maxPower = 1.0;
     for (int i = 0; i < points; ++i) {
-        if (power[i] > maxPower) maxPower = power[i];
+        if (correctedPower[i] > maxPower) maxPower = correctedPower[i];
     }
 
     // Рисуем оси
@@ -589,7 +626,7 @@ void CMFCApplication1View::DrawPowerNCurve(CDC* pDC)
     BOOL first = TRUE;
     for (int i = 0; i < points; ++i) {
         int x = leftMargin + (int)((nSizes[i] - nMin) * scaleX);
-        int y = topMargin + chartHeight - (int)(power[i] * scaleY);
+        int y = topMargin + chartHeight - (int)(correctedPower[i] * scaleY);
 
         // Ограничиваем y в пределах графика
         if (y < topMargin) y = topMargin;
@@ -603,14 +640,27 @@ void CMFCApplication1View::DrawPowerNCurve(CDC* pDC)
             pDC->LineTo(x, y);
         }
 
-        // Рисуем точки
-        CBrush dotBrush(RGB(255, 0, 0));
-        CBrush* pOldBrush = pDC->SelectObject(&dotBrush);
-        pDC->Ellipse(x - 3, y - 3, x + 3, y + 3);
-        pDC->SelectObject(pOldBrush);
+        // Рисуем точки (отмечаем красным скорректированные значения)
+        if (power[i] < alpha/2) {
+            // Скорректированные точки рисуем другим цветом/стилем
+            CPen orangePen(PS_SOLID, 2, RGB(255, 140, 0));
+            CBrush orangeBrush(RGB(255, 140, 0));
+            CPen* pTempPen = pDC->SelectObject(&orangePen);
+            CBrush* pTempBrush = pDC->SelectObject(&orangeBrush);
+            pDC->Ellipse(x - 4, y - 4, x + 4, y + 4);
+            pDC->SelectObject(pTempPen);
+            pDC->SelectObject(pTempBrush);
+        }
+        else {
+            // Обычные точки
+            CBrush dotBrush(RGB(255, 0, 0));
+            CBrush* pOldBrush = pDC->SelectObject(&dotBrush);
+            pDC->Ellipse(x - 3, y - 3, x + 3, y + 3);
+            pDC->SelectObject(pOldBrush);
+        }
     }
 
-    // Линия уровня значимости (α)
+    // Линия уровня значимости (alpha)
     CPen bluePen(PS_SOLID, 1, RGB(0, 0, 255));
     pDC->SelectObject(&bluePen);
     int alphaY = topMargin + chartHeight - (int)(alpha * scaleY);
@@ -655,7 +705,7 @@ void CMFCApplication1View::DrawPowerNCurve(CDC* pDC)
     Distribution* pH1 = pDoc->GetAltDistribution();
     Distribution* pH0 = pDoc->GetNullDistribution();
     CString title;
-    title.Format(_T("Кривая мощности (H₁: n=%d, p=%.2f, H₀: n=%d, p=%.2f, α=%.2f)"),
+    title.Format(_T("Кривая мощности (H₁: k=%d, p=%.2f, H₀: k=%d, p=%.2f, α=%.2f)"),
         pH1->GetNumTries(), pH1->GetP(),
         pH0->GetNumTries(), pH0->GetP(),
         alpha);
@@ -665,8 +715,10 @@ void CMFCApplication1View::DrawPowerNCurve(CDC* pDC)
     pDC->SelectObject(&font);
     pDC->SetTextColor(RGB(255, 0, 0));
     pDC->TextOut(leftMargin + chartWidth - 130, topMargin + 10, _T("●——— мощность"));
+    pDC->SetTextColor(RGB(255, 140, 0));
+    pDC->TextOut(leftMargin + chartWidth - 130, topMargin + 30, _T("◆——— скорректированная мощность"));
     pDC->SetTextColor(RGB(0, 0, 255));
-    pDC->TextOut(leftMargin + chartWidth - 130, topMargin + 30, _T("——— α (уровень значимости)"));
+    pDC->TextOut(leftMargin + chartWidth - 130, topMargin + 50, _T("——— α (уровень значимости)"));
     pDC->SetTextColor(RGB(0, 0, 0));
 
     // Информация о параметрах
@@ -678,13 +730,21 @@ void CMFCApplication1View::DrawPowerNCurve(CDC* pDC)
     info.Format(_T("n от %d до %d, шаг %d"), nMin, nMax, nStep);
     pDC->TextOut(leftMargin, topMargin + chartHeight + 35, info);
 
+    if (hasCorrection) {
+        CString correctionInfo;
+        correctionInfo.Format(_T("Примечание: мощность не может быть меньше уровня значимости α=%.2f"), alpha);
+        pDC->TextOut(leftMargin, topMargin + chartHeight + 50, correctionInfo);
+    }
+
     pDC->SelectObject(pOldFont);
     pDC->SelectObject(pOldPen);
 
     font.DeleteObject();
     titleFont.DeleteObject();
     infoFont.DeleteObject();
+
     delete[] nSizes;
+    delete[] correctedPower; // Не забываем освободить память
 }
 
 

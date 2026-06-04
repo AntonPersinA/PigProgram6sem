@@ -1,5 +1,6 @@
 var searchData=
 [
-  ['uifirstusertoolbarid_0',['uiFirstUserToolBarId',['../_main_frm_8cpp.html#ac26fb356b19501050f97f01d94ce8420',1,'MainFrm.cpp']]],
-  ['uilastusertoolbarid_1',['uiLastUserToolBarId',['../_main_frm_8cpp.html#a15d7db714bae16d90e4402c87a810d22',1,'MainFrm.cpp']]]
+  ['реализации_3a_0',['Реализации:',['../index.html#autotoc_md9',1,'']]],
+  ['распределение_1',['Distribution - биномиальное распределение',['../index.html#autotoc_md3',1,'']]],
+  ['распределение_20анализ_20и_20проверка_20гипотез_2',['Биномиальное распределение - Анализ и проверка гипотез',['../index.html',1,'']]]
 ];

@@ -22,6 +22,7 @@ CPowerParamDlg::CPowerParamDlg(CWnd* pParent /*=nullptr*/)
 	, m_nBin_max(0)
 	, m_nStep(0)
 	, m_alpha(0)
+	, m_N_p_val(0)
 	, m_method(GenerationMethod::Bernoulli)
 {
 
@@ -50,6 +51,8 @@ void CPowerParamDlg::DoDataExchange(CDataExchange* pDX)
 	DDV_MinMaxInt(pDX, m_nStep, 1, 1000);
 	DDX_Text(pDX, ID_SET_SAMPLE_SIZE3, m_alpha);
 	DDV_MinMaxDouble(pDX, m_alpha, 0, 1);
+	DDX_Text(pDX, ID_SET_SAMPLE_SIZE, m_N_p_val);
+	DDV_MinMaxInt(pDX, m_N_p_val, 1, 1000000);
 
 	int tempMethod = GetMethodAsInt();
 	DDX_Radio(pDX, IDC_RADIO_BERNUOLLI, tempMethod);

@@ -1,5 +1,7 @@
 var searchData=
 [
-  ['loadcustomstate_0',['LoadCustomState',['../class_c_m_f_c_application1_app.html#a5524bd89f80f347f3b25fa8ef42485f0',1,'CMFCApplication1App']]],
-  ['loadframe_1',['LoadFrame',['../class_c_main_frame.html#a5079f9fe53772359e3d7b2ecaa75f094',1,'CMainFrame']]]
+  ['квадрат_0',['Chi2Histogram - критерий хи-квадрат',['../index.html#autotoc_md4',1,'']]],
+  ['классы_1',['Математические классы',['../index.html#autotoc_md2',1,'']]],
+  ['критерий_20хи_20квадрат_2',['Chi2Histogram - критерий хи-квадрат',['../index.html#autotoc_md4',1,'']]],
+  ['критерия_3a_3',['Статистика критерия:',['../index.html#autotoc_md5',1,'']]]
 ];

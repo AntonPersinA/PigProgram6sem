@@ -11,13 +11,13 @@
 
 #endif
 
-SampleBernulli::SampleBernulli()
-    : Sample()
+SampleBernulli::SampleBernulli(std::mt19937& gen)
+    : Sample(gen)
 {
 }
 
-SampleBernulli::SampleBernulli(int size, const Distribution& dist)
-    : Sample()
+SampleBernulli::SampleBernulli(int size, const Distribution& dist, std::mt19937& gen)
+    : Sample(gen)
 {
     m_size = size;
     m_distribution = dist;

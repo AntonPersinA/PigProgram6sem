@@ -42,12 +42,12 @@ private:
     void MoveFrom(Chi2Histogram&& other) noexcept;
     void Free();
 
-    int* m_empiricalFreq;
-    double* m_theoreticalFreq;
-    int m_numBins;
-    int m_sampleSize;
+    int* m_empiricalFreq{};
+    double* m_theoreticalFreq{};
+    int m_numBins{};
+    int m_sampleSize{};
 
-    double m_chiStat;
-    int m_df; // число степеней свободы
-    double m_pLevel;
+    double m_chiStat{};
+    int m_df{}; // число степеней свободы
+    double m_pLevel{};
 };

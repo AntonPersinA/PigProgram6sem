@@ -1,19 +1,23 @@
 <map id="fequal" name="fequal">
-<area shape="rect" id="Node000001" title=" " alt="" coords="558,56,614,83"/>
-<area shape="rect" id="Node000002" href="$probdist_8cpp.html#a8da0a1147414633b15071e4a4ff26f4c" title=" " alt="" coords="326,31,371,57"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="539,65,371,49,371,44,545,64"/>
-<area shape="rect" id="Node000006" href="$probdist_8cpp.html#a057182f4550235a515069a2ca156b3b2" title=" " alt="" coords="431,81,510,108"/>
-<area shape="poly" id="edge6_Node000001_Node000006" title=" " alt="" coords="545,78,510,89,509,83,540,79"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="364,15,359,11,348,9,338,11,332,16,331,22,334,31,329,29,325,22,328,13,336,6,348,4,361,7,370,15"/>
-<area shape="rect" id="Node000003" href="$probdist_8cpp.html#a3957290ed30bb34447f2c91b13a4bb80" title=" " alt="" coords="217,5,265,32"/>
-<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="308,36,266,27,266,22,313,35"/>
-<area shape="rect" id="Node000005" href="$probdist_8cpp.html#a0709e4e541f2ef03ce952c7ba273e1e0" title=" " alt="" coords="217,56,265,83"/>
-<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="308,54,266,66,265,61,313,52"/>
-<area shape="rect" id="Node000004" href="$class_chi2_histogram.html#abd33f65eb353528b493614cbcd272669" title=" " alt="" coords="5,5,169,32"/>
-<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="199,20,169,21,168,16,204,18"/>
-<area shape="poly" id="edge7_Node000006_Node000002" title=" " alt="" coords="420,75,371,56,372,51,425,75"/>
-<area shape="rect" id="Node000007" href="$probdist_8cpp.html#a785295db8ec8dd64dc6d183369f279ed" title=" " alt="" coords="313,81,383,108"/>
-<area shape="poly" id="edge8_Node000006_Node000007" title=" " alt="" coords="414,95,384,97,384,92,419,94"/>
-<area shape="rect" id="Node000008" href="$probdist_8cpp.html#a7936282c176d94a35a5b48cee3344697" title=" " alt="" coords="313,132,383,159"/>
-<area shape="poly" id="edge9_Node000006_Node000008" title=" " alt="" coords="425,114,383,134,381,129,420,115"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="859,56,916,83"/>
+<area shape="rect" id="Node000002" href="$probdist_8cpp.html#a8da0a1147414633b15071e4a4ff26f4c" title=" " alt="" coords="627,31,672,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="841,65,673,49,673,44,846,65"/>
+<area shape="rect" id="Node000008" href="$probdist_8cpp.html#a057182f4550235a515069a2ca156b3b2" title=" " alt="" coords="733,81,811,108"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="847,78,812,89,811,83,841,79"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="666,14,661,11,650,9,639,11,634,16,632,22,635,31,630,29,627,22,629,13,637,6,650,4,663,7,671,16"/>
+<area shape="rect" id="Node000003" href="$probdist_8cpp.html#a3957290ed30bb34447f2c91b13a4bb80" title=" " alt="" coords="518,5,567,32"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="610,35,567,27,567,22,615,35"/>
+<area shape="rect" id="Node000007" href="$probdist_8cpp.html#a0709e4e541f2ef03ce952c7ba273e1e0" title=" " alt="" coords="518,56,567,83"/>
+<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="615,52,568,66,567,61,610,53"/>
+<area shape="rect" id="Node000004" href="$class_chi2_histogram.html#abd33f65eb353528b493614cbcd272669" title=" " alt="" coords="307,5,470,32"/>
+<area shape="poly" id="edge4_Node000003_Node000004" title=" " alt="" coords="500,19,471,21,470,16,506,18"/>
+<area shape="rect" id="Node000005" href="$_console_application1_8cpp.html#a91592fe64ef859b98f03adf82c529f7d" title=" " alt="" coords="103,5,259,32"/>
+<area shape="poly" id="edge5_Node000004_Node000005" title=" " alt="" coords="289,19,260,21,259,16,294,18"/>
+<area shape="rect" id="Node000006" href="$_console_application1_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,55,32"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="85,20,56,21,54,16,89,17"/>
+<area shape="poly" id="edge9_Node000008_Node000002" title=" " alt="" coords="722,75,672,56,673,51,727,75"/>
+<area shape="rect" id="Node000009" href="$probdist_8cpp.html#a785295db8ec8dd64dc6d183369f279ed" title=" " alt="" coords="615,81,685,108"/>
+<area shape="poly" id="edge10_Node000008_Node000009" title=" " alt="" coords="715,95,686,97,685,92,721,95"/>
+<area shape="rect" id="Node000010" href="$probdist_8cpp.html#a7936282c176d94a35a5b48cee3344697" title=" " alt="" coords="615,132,685,159"/>
+<area shape="poly" id="edge11_Node000008_Node000010" title=" " alt="" coords="727,114,684,134,683,129,721,115"/>
 </map>

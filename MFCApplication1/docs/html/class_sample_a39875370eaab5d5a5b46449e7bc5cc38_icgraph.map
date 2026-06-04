@@ -1,5 +1,15 @@
 <map id="Sample::GetData" name="Sample::GetData">
-<area shape="rect" id="Node000001" title=" " alt="" coords="218,5,340,32"/>
-<area shape="rect" id="Node000002" href="$class_chi2_histogram.html#a3e57c1c5d4886e71ef089bb6d1d5c9c7" title=" " alt="" coords="5,5,170,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,19,170,21,170,16,205,19"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="519,56,642,83"/>
+<area shape="rect" id="Node000002" href="$_console_application1_8cpp.html#a145bfda42dd72eee8b8a07c1b39de063" title=" " alt="" coords="308,5,471,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="510,51,442,35,443,30,515,51"/>
+<area shape="rect" id="Node000004" href="$_console_application1_8cpp.html#afb448c41dcd23319566f809e0a0c1aec" title=" " alt="" coords="109,56,253,83"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="502,71,254,72,253,67,505,67"/>
+<area shape="rect" id="Node000005" href="$class_chi2_histogram.html#a3e57c1c5d4886e71ef089bb6d1d5c9c7" title=" " alt="" coords="307,107,471,133"/>
+<area shape="poly" id="edge5_Node000001_Node000005" title=" " alt="" coords="515,87,443,109,442,103,510,88"/>
+<area shape="rect" id="Node000003" href="$_console_application1_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,56,55,83"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="289,22,200,31,103,47,57,61,54,57,102,41,199,26,294,20"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="91,71,55,72,54,67,95,68"/>
+<area shape="rect" id="Node000006" href="$_console_application1_8cpp.html#a91592fe64ef859b98f03adf82c529f7d" title=" " alt="" coords="103,107,259,133"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="289,120,260,123,259,117,294,120"/>
+<area shape="poly" id="edge7_Node000006_Node000003" title=" " alt="" coords="120,102,102,97,55,81,55,75,104,92,125,101"/>
 </map>

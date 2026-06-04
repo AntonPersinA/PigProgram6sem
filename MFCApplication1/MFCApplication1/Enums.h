@@ -1,14 +1,14 @@
 #pragma once
 
 enum class GenerationMethod {
-    Bernoulli = 0,        // Метод Бернулли (прямая симуляция)
-    InverseFunction = 1   // Метод обратной функции (табличный)
+    Bernoulli,        // Метод Бернулли (прямая симуляция)
+    InverseFunction   // Метод обратной функции (табличный)
 };
 
 enum class DisplayMode {
-    Binomial = 0,      // Гистограмма биномиального распределения
-    PValueECDF = 1,     // ECDF p-value
-    PowerCurve = 2
+    Binomial,      // Гистограмма биномиального распределения
+    PValueECDF,     // ECDF p-value
+    PowerCurve
 };
 inline GenerationMethod IntToMethod(int value) {
     switch (value) {

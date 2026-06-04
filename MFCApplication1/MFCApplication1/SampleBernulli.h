@@ -13,8 +13,8 @@
 class SampleBernulli : public Sample
 {
 public:
-    SampleBernulli();
-    SampleBernulli(int size, const Distribution& dist);
+    SampleBernulli(std::mt19937& gen);
+    SampleBernulli(int size, const Distribution& dist, std::mt19937& gen);
     virtual ~SampleBernulli();
 
     SampleBernulli(const SampleBernulli& other);

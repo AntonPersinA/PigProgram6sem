@@ -1,5 +1,9 @@
 <map id="pChi" name="pChi">
-<area shape="rect" id="Node000001" title=" " alt="" coords="217,5,265,32"/>
-<area shape="rect" id="Node000002" href="$class_chi2_histogram.html#abd33f65eb353528b493614cbcd272669" title=" " alt="" coords="5,5,169,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="199,19,169,21,169,16,204,19"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="518,5,567,32"/>
+<area shape="rect" id="Node000002" href="$class_chi2_histogram.html#abd33f65eb353528b493614cbcd272669" title=" " alt="" coords="307,5,470,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="500,19,470,21,470,16,506,19"/>
+<area shape="rect" id="Node000003" href="$_console_application1_8cpp.html#a91592fe64ef859b98f03adf82c529f7d" title=" " alt="" coords="103,5,259,32"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="289,19,259,21,259,16,294,19"/>
+<area shape="rect" id="Node000004" href="$_console_application1_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,55,32"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="85,20,55,21,55,16,90,18"/>
 </map>

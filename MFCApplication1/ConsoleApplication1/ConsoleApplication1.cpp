@@ -6,8 +6,6 @@
 #include "../MFCApplication1/SampleBernulli.h"
 #include "../MFCApplication1/SampleTable.h"
 #include "../MFCApplication1/Chi2Histogram.h"
-#include "Doc.h"
-#include "View.h"
 
 // Helper to print arrays nicely
 void PrintArray(const int* data, int size, const char* title) {
@@ -120,60 +118,6 @@ void HowTo_Chi2Histogram() {
         std::cout << "Result: Cannot reject H0\n";
 }
 
-// ============================================================================
-// 5. HOW TO USE ConsoleDoc – manage hypothesis testing logic
-// ============================================================================
-void HowTo_ConsoleDoc() {
-    std::cout << "\n=== 5. ConsoleDoc – Document Logic ===\n";
-
-    ConsoleDoc doc;
-
-    // Set model parameters
-    doc.SetModelParams(0.6, 8, 100, GenerationMethod::Bernoulli);
-    std::cout << "Model set: p1=" << doc.GetP1() << ", k1=" << doc.GetK1()
-        << ", n_bin=" << doc.GetNBin() << "\n";
-
-    // Regenerate sample and show histogram data
-    doc.RegenerateSample();
-    std::cout << "Histogram bins (merged): " << doc.GetNumBins() << "\n";
-
-    // Set hypothesis H0 vs H1 and generate p-values for ECDF
-    doc.SetHypothesisParams(0.5, 10, 0.55, 10, 100, 10000, GenerationMethod::InverseFunction);
-    doc.GeneratePValues();
-    std::cout << "Generated " << doc.GetNPVals() << " p-values\n";
-    std::cout << "KS max diff = " << doc.GetMaxDiff() << "\n";
-    std::cout << "Uniform? " << (doc.IsUniform() ? "Yes" : "No") << "\n";
-
-    // Set power calculation parameters
-    doc.SetPowerParams(0.5, 10, 0.54, 10,
-        30, 150, 20,  // n_min, n_max, n_step
-        0.05,         // alpha
-        GenerationMethod::Bernoulli);
-    doc.GeneratePowerFromN();
-    std::cout << "Power curve points: " << doc.GetPowerNPoints() << "\n";
-    const double* power = doc.GetPower();
-    if (power) {
-        std::cout << "Power values:\n";
-        for (int i = 0; i < doc.GetPowerNPoints(); ++i) {
-            int n = doc.GetN_min() + i * doc.GetN_step();
-            std::cout << "n=" << n << " -> power=" << power[i] << "\n";
-        }
-    }
-}
-
-// ============================================================================
-// 6. HOW TO USE ConsoleView
-// ============================================================================
-void HowTo_ConsoleView() {
-    std::cout << "\n=== 6. ConsoleView (Interactive Mode) ===\n";
-    std::cout << "You can run interactive menu by calling view.Run()\n";
-    std::cout << "Example:\n";
-    std::cout << "  ConsoleView view;\n";
-    std::cout << "  view.Run();\n";
-    std::cout << "But for automation, we prefer direct Doc calls as above.\n";
-}
-
-
 int main() {
     std::cout << std::fixed << std::setprecision(5);
 
@@ -181,8 +125,6 @@ int main() {
     HowTo_SampleBernoulli();
     HowTo_SampleTable();
     HowTo_Chi2Histogram();
-    HowTo_ConsoleDoc();
-    HowTo_ConsoleView();
 
     std::cout << "\n=== All demonstrations completed successfully ===\n";
     return 0;

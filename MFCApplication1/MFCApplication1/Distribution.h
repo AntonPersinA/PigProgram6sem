@@ -26,8 +26,8 @@ private:
     void CopyFrom(const Distribution& other);
     void Free();
 
-    double m_p;
-    int m_numTries;
-    double* m_probabilities;
-    int m_maxCalculated;
+    double m_p{};
+    int m_numTries{};
+    double* m_probabilities{};
+    int m_maxCalculated{};
 };

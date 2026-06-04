@@ -10,9 +10,16 @@
 
 #endif
 
+Sample::Sample(std::mt19937& gen)
+    : m_gen(gen)
+    , m_size(0)
+    , m_pData(nullptr)
+{
+}
 
 Sample::Sample(const Sample& other)
-    : m_size(other.m_size)
+    : m_gen(other.m_gen)
+    , m_size(other.m_size)
     , m_distribution(other.m_distribution)
 {
     if (m_size > 0) {
@@ -32,6 +39,7 @@ Sample& Sample::operator=(const Sample& other)
         delete[] m_pData;
         m_size = other.m_size;
         m_distribution = other.m_distribution;
+        m_gen = other.m_gen;
         if (m_size > 0) {
             m_pData = new int[m_size];
             for (int i = 0; i < m_size; ++i) {
@@ -49,6 +57,7 @@ Sample::Sample(Sample&& other) noexcept
     : m_pData(other.m_pData)
     , m_size(other.m_size)
     , m_distribution(std::move(other.m_distribution))
+    , m_gen(other.m_gen)
 {
     other.m_pData = nullptr;
     other.m_size = 0;
@@ -61,6 +70,8 @@ Sample& Sample::operator=(Sample&& other) noexcept
         m_pData = other.m_pData;
         m_size = other.m_size;
         m_distribution = std::move(other.m_distribution);
+        m_gen = other.m_gen;
+
         other.m_pData = nullptr;
         other.m_size = 0;
     }

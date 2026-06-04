@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.17.0"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Биномиальное распределение: Main Page</title>
+<title>Биномиальное распределение: Биномиальное распределение - Анализ и проверка гипотез</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="codefolding.js"></script>
 <script type="text/javascript" src="clipboard.js"></script>
@@ -16,6 +16,13 @@
 <link href="search/search.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="search/searchdata.js"></script>
 <script type="text/javascript" src="search/search.js"></script>
+<script type="text/x-mathjax-config">
+MathJax.Hub.Config({
+  extensions: ["tex2jax.js"],
+  jax: ["input/TeX","output/HTML-CSS"],
+});
+</script>
+<script type="text/javascript" async="async" src="https://cdn.jsdelivr.net/npm/mathjax@2/MathJax.js"></script>
 <script type="module">
 import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
 const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'default';
@@ -115,10 +122,55 @@ document.addEventListener('DOMContentLoaded',() => { initNavTree('index.html',''
 </div>
 </div>
 
-<div class="header">
-  <div class="headertitle"><div class="title">Биномиальное распределение Documentation</div></div>
+<div><div class="header">
+  <div class="headertitle"><div class="title">Биномиальное распределение - Анализ и проверка гипотез </div></div>
 </div><!--header-->
 <div class="contents">
+<div class="textblock"><p><a class="anchor" id="mainpage"></a></p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md0"></a>
+Описание проекта</h1>
+<p>Данный проект предназначен для анализа биномиального распределения и проверки статистических гипотез с использованием <b>критерия согласия хи-квадрат (χ²)</b> Пирсона.</p>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md1"></a>
+Основные возможности</h1>
+<ul>
+<li>Генерация выборок из биномиального распределения (два метода)</li>
+<li>Вычисление вероятностей биномиального распределения</li>
+<li>Расчёт статистики критерия хи-квадрат</li>
+<li>Автоматическое объединение интервалов (условие E_i ≥ 5)</li>
+</ul>
+<h1 class="doxsection"><a class="anchor" id="autotoc_md2"></a>
+Математические классы</h1>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md3"></a>
+Distribution - биномиальное распределение</h2>
+<p>Класс реализует биномиальное распределение с параметрами:</p><ul>
+<li><b>p</b> — вероятность успеха в одном испытании</li>
+<li><b>n</b> — количество испытаний (numTries)</li>
+</ul>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md4"></a>
+Chi2Histogram - критерий хи-квадрат</h2>
+<p>Класс реализует проверку гипотезы о соответствии эмпирического распределения теоретическому биномиальному.</p>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md5"></a>
+Статистика критерия:</h3>
+<p class="formulaDsp">
+\[ \chi^2 = \sum_{i=1}^{k} \frac{(n_i - np^{(0)}_i)^2}{np^{(0)}_i} \]
+</p>
+<p>где:</p><ul>
+<li>\( n_i \) — наблюдаемая (эмпирическая) частота</li>
+<li>\( np^{(0)}_i \) — ожидаемая (теоретическая) частота</li>
+</ul>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md6"></a>
+Число степеней свободы:</h3>
+<p class="formulaDsp">
+\[ df = k - 1 \]
+</p>
+<h2 class="doxsection"><a class="anchor" id="autotoc_md7"></a>
+Sample - генерация выборок</h2>
+<p>Абстрактный базовый класс для генерации выборок из биномиального распределения.</p>
+<h3 class="doxsection"><a class="anchor" id="autotoc_md8"></a>
+Реализации:</h3>
+<p><b>SampleBernulli</b> — метод прямого моделирования</p>
+<p><b>SampleTable</b> — метод прямого моделирования </p>
+</div></div><!-- PageDoc -->
 <a href="doxygen_crawl.html"></a>
 </div><!-- contents -->
 </div><!-- doc-content -->

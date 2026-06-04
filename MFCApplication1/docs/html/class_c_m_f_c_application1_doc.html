@@ -164,11 +164,6 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a27f522781c321822be39946acabfc11f" id="r_a27f522781c321822be39946acabfc11f"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a27f522781c321822be39946acabfc11f">GetNBin</a> () const</td></tr>
 <tr class="memitem:aed668edd4a8afb445246e2cb50283f1b" id="r_aed668edd4a8afb445246e2cb50283f1b"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aed668edd4a8afb445246e2cb50283f1b">GetNPVal</a> () const</td></tr>
 <tr class="memitem:ab2b4cf202ce9a98acd32055b8a7df79a" id="r_ab2b4cf202ce9a98acd32055b8a7df79a"><td class="memItemLeft">const double *&#160;</td><td class="memItemRight"><a class="el" href="#ab2b4cf202ce9a98acd32055b8a7df79a">GetXiPLevels</a> () const</td></tr>
-<tr class="memitem:a35e1f052bf0e6d0c494f734d230068c2" id="r_a35e1f052bf0e6d0c494f734d230068c2"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a35e1f052bf0e6d0c494f734d230068c2">SetModelParams</a> (double p1, int k1, int n_bin, <a class="el" href="_enums_8h.html#a7da852184af3d7ad89db5b8968999ebd">GenerationMethod</a> method)</td></tr>
-<tr class="memitem:a59922f5edc45e08a51f8a9c208ddf123" id="r_a59922f5edc45e08a51f8a9c208ddf123"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a59922f5edc45e08a51f8a9c208ddf123">RegenerateSample</a> ()</td></tr>
-<tr class="memitem:afd0ec88e3619d17ebbb4da2cab85ae98" id="r_afd0ec88e3619d17ebbb4da2cab85ae98"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#afd0ec88e3619d17ebbb4da2cab85ae98">SetHypothesisParams</a> (double p0, int k0, double p1, int k1, int n_bin, int n_p_val, <a class="el" href="_enums_8h.html#a7da852184af3d7ad89db5b8968999ebd">GenerationMethod</a> method)</td></tr>
-<tr class="memitem:acd801dda839c66a2d38b0af936a7d1cf" id="r_acd801dda839c66a2d38b0af936a7d1cf"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#acd801dda839c66a2d38b0af936a7d1cf">GeneratePValues</a> ()</td></tr>
-<tr class="memitem:a3c20c8d2b1d7a8a6e9e9f4274d83386f" id="r_a3c20c8d2b1d7a8a6e9e9f4274d83386f"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a3c20c8d2b1d7a8a6e9e9f4274d83386f">SetPowerParams</a> (double p0, int k0, double p1, int k1, int n_min, int n_max, int n_step, double alpha, <a class="el" href="_enums_8h.html#a7da852184af3d7ad89db5b8968999ebd">GenerationMethod</a> method)</td></tr>
 <tr class="memitem:a1d2ee4b987c40360f5204532f9e2c18b" id="r_a1d2ee4b987c40360f5204532f9e2c18b"><td class="memItemLeft">afx_msg void&#160;</td><td class="memItemRight"><a class="el" href="#a1d2ee4b987c40360f5204532f9e2c18b">OnRegenerateSample</a> ()</td></tr>
 <tr class="memitem:a0f0249672a99deae31332c26afad7dc6" id="r_a0f0249672a99deae31332c26afad7dc6"><td class="memItemLeft">afx_msg void&#160;</td><td class="memItemRight"><a class="el" href="#a0f0249672a99deae31332c26afad7dc6">OnModelDialog</a> ()</td></tr>
 <tr class="memitem:aefc9a18a1cd130a6e1b10e759ff4d704" id="r_aefc9a18a1cd130a6e1b10e759ff4d704"><td class="memItemLeft">afx_msg void&#160;</td><td class="memItemRight"><a class="el" href="#aefc9a18a1cd130a6e1b10e759ff4d704">OnXiRegenerateSample</a> ()</td></tr>
@@ -192,14 +187,14 @@ Private Attributes</h2></td></tr>
 <tr class="memitem:a84248b3289e8fdfb2f8665a7beb5aaa4" id="r_a84248b3289e8fdfb2f8665a7beb5aaa4"><td class="memItemLeft"><a class="el" href="class_distribution.html">Distribution</a>&#160;</td><td class="memItemRight"><a class="el" href="#a84248b3289e8fdfb2f8665a7beb5aaa4">m_distribution</a></td></tr>
 <tr class="memitem:a51b7a4742b42ba9d4dc5373fe046d25a" id="r_a51b7a4742b42ba9d4dc5373fe046d25a"><td class="memItemLeft"><a class="el" href="class_sample.html">Sample</a> *&#160;</td><td class="memItemRight"><a class="el" href="#a51b7a4742b42ba9d4dc5373fe046d25a">m_pSample</a></td></tr>
 <tr class="memitem:ab2fba7181732a6cd234b052802077e27" id="r_ab2fba7181732a6cd234b052802077e27"><td class="memItemLeft"><a class="el" href="class_chi2_histogram.html">Chi2Histogram</a>&#160;</td><td class="memItemRight"><a class="el" href="#ab2fba7181732a6cd234b052802077e27">m_histogram</a></td></tr>
-<tr class="memitem:ae658d31f0f65242aadcb544b58918915" id="r_ae658d31f0f65242aadcb544b58918915"><td class="memItemLeft">double *&#160;</td><td class="memItemRight"><a class="el" href="#ae658d31f0f65242aadcb544b58918915">m_p_levels</a></td></tr>
-<tr class="memitem:a5a2015c0e83d02453c0639d323a80411" id="r_a5a2015c0e83d02453c0639d323a80411"><td class="memItemLeft">double *&#160;</td><td class="memItemRight"><a class="el" href="#a5a2015c0e83d02453c0639d323a80411">m_power</a></td></tr>
+<tr class="memitem:ae658d31f0f65242aadcb544b58918915" id="r_ae658d31f0f65242aadcb544b58918915"><td class="memItemLeft">double *&#160;</td><td class="memItemRight"><a class="el" href="#ae658d31f0f65242aadcb544b58918915">m_p_levels</a> {}</td></tr>
+<tr class="memitem:a5a2015c0e83d02453c0639d323a80411" id="r_a5a2015c0e83d02453c0639d323a80411"><td class="memItemLeft">double *&#160;</td><td class="memItemRight"><a class="el" href="#a5a2015c0e83d02453c0639d323a80411">m_power</a> {}</td></tr>
 <tr class="memitem:a1a7cfe00398737d42ea0aa7b146d08a4" id="r_a1a7cfe00398737d42ea0aa7b146d08a4"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a1a7cfe00398737d42ea0aa7b146d08a4">N_bin</a> = 100</td></tr>
 <tr class="memitem:a66020c1e4d03d5954f229eae48652e4d" id="r_a66020c1e4d03d5954f229eae48652e4d"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a66020c1e4d03d5954f229eae48652e4d">N_p_val</a> = 10000</td></tr>
-<tr class="memitem:a663795985b5f180b88c97124b6277c63" id="r_a663795985b5f180b88c97124b6277c63"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a663795985b5f180b88c97124b6277c63">Alpha</a></td></tr>
-<tr class="memitem:a9054a78045b9bfe51092a7a3a22a2791" id="r_a9054a78045b9bfe51092a7a3a22a2791"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a9054a78045b9bfe51092a7a3a22a2791">BinN_min</a></td></tr>
-<tr class="memitem:a0371974f5e42d3a2568f3a22731caf64" id="r_a0371974f5e42d3a2568f3a22731caf64"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a0371974f5e42d3a2568f3a22731caf64">BinN_max</a></td></tr>
-<tr class="memitem:a2582b85a31fe8e62a86bccfa2d32dac5" id="r_a2582b85a31fe8e62a86bccfa2d32dac5"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a2582b85a31fe8e62a86bccfa2d32dac5">BinN_step</a></td></tr>
+<tr class="memitem:a663795985b5f180b88c97124b6277c63" id="r_a663795985b5f180b88c97124b6277c63"><td class="memItemLeft">double&#160;</td><td class="memItemRight"><a class="el" href="#a663795985b5f180b88c97124b6277c63">Alpha</a> {}</td></tr>
+<tr class="memitem:a9054a78045b9bfe51092a7a3a22a2791" id="r_a9054a78045b9bfe51092a7a3a22a2791"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a9054a78045b9bfe51092a7a3a22a2791">BinN_min</a> {}</td></tr>
+<tr class="memitem:a0371974f5e42d3a2568f3a22731caf64" id="r_a0371974f5e42d3a2568f3a22731caf64"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a0371974f5e42d3a2568f3a22731caf64">BinN_max</a> {}</td></tr>
+<tr class="memitem:a2582b85a31fe8e62a86bccfa2d32dac5" id="r_a2582b85a31fe8e62a86bccfa2d32dac5"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a2582b85a31fe8e62a86bccfa2d32dac5">BinN_step</a> {}</td></tr>
 <tr class="memitem:a12e0e3c5d62bd960285e1f343ecd0747" id="r_a12e0e3c5d62bd960285e1f343ecd0747"><td class="memItemLeft"><a class="el" href="_enums_8h.html#a7da852184af3d7ad89db5b8968999ebd">GenerationMethod</a>&#160;</td><td class="memItemRight"><a class="el" href="#a12e0e3c5d62bd960285e1f343ecd0747">m_currentMethod</a></td></tr>
 <tr class="memitem:a83959b3191539fb0727e81a7e6d17f07" id="r_a83959b3191539fb0727e81a7e6d17f07"><td class="memItemLeft"><a class="el" href="_enums_8h.html#a59b40c5838e0a3d2bfbfa64c85d7ca27">DisplayMode</a>&#160;</td><td class="memItemRight"><a class="el" href="#a83959b3191539fb0727e81a7e6d17f07">m_displayMode</a> = <a class="el" href="_enums_8h.html#a4ea7ad56ac60c0b89f4957709e24f574">IntToDisplayMode</a>(0)</td></tr>
 </table>
@@ -234,7 +229,7 @@ Here is the call graph for this function:</div>
 <div class="dynheader">
 Here is the caller graph for this function:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_c_m_f_c_application1_doc_ad290dbe4c82429e3fabc2e638971ac89_icgraph.svg" width="590" height="384"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_c_m_f_c_application1_doc_ad290dbe4c82429e3fabc2e638971ac89_icgraph.svg" width="590" height="314"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 
 </div>
@@ -406,23 +401,6 @@ Here is the caller graph for this function:</div>
 <div class="dyncontent">
 <div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_c_m_f_c_application1_doc_a08bd1bc98794aa1e55f1ea421b78ac70_icgraph.svg" width="374" height="120"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
-
-</div>
-</div>
-<a id="acd801dda839c66a2d38b0af936a7d1cf" name="acd801dda839c66a2d38b0af936a7d1cf"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#acd801dda839c66a2d38b0af936a7d1cf">&#9670;&#160;</a></span>GeneratePValues()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void CMFCApplication1Doc::GeneratePValues </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
 
 </div>
 </div>
@@ -1257,23 +1235,6 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="a59922f5edc45e08a51f8a9c208ddf123" name="a59922f5edc45e08a51f8a9c208ddf123"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a59922f5edc45e08a51f8a9c208ddf123">&#9670;&#160;</a></span>RegenerateSample()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void CMFCApplication1Doc::RegenerateSample </td>
-          <td>(</td>
-          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="a95a3a5e591b05f8668ffa4561b237044" name="a95a3a5e591b05f8668ffa4561b237044"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a95a3a5e591b05f8668ffa4561b237044">&#9670;&#160;</a></span>Serialize()</h2>
 
@@ -1324,144 +1285,6 @@ Here is the call graph for this function:</div>
 
 </div>
 </div>
-<a id="afd0ec88e3619d17ebbb4da2cab85ae98" name="afd0ec88e3619d17ebbb4da2cab85ae98"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#afd0ec88e3619d17ebbb4da2cab85ae98">&#9670;&#160;</a></span>SetHypothesisParams()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void CMFCApplication1Doc::SetHypothesisParams </td>
-          <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>p0</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>k0</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>p1</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>k1</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>n_bin</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>n_p_val</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="_enums_8h.html#a7da852184af3d7ad89db5b8968999ebd">GenerationMethod</a></td>          <td class="paramname"><span class="paramname"><em>method</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a35e1f052bf0e6d0c494f734d230068c2" name="a35e1f052bf0e6d0c494f734d230068c2"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a35e1f052bf0e6d0c494f734d230068c2">&#9670;&#160;</a></span>SetModelParams()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void CMFCApplication1Doc::SetModelParams </td>
-          <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>p1</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>k1</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>n_bin</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="_enums_8h.html#a7da852184af3d7ad89db5b8968999ebd">GenerationMethod</a></td>          <td class="paramname"><span class="paramname"><em>method</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-
-</div>
-</div>
-<a id="a3c20c8d2b1d7a8a6e9e9f4274d83386f" name="a3c20c8d2b1d7a8a6e9e9f4274d83386f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3c20c8d2b1d7a8a6e9e9f4274d83386f">&#9670;&#160;</a></span>SetPowerParams()</h2>
-
-<div class="memitem">
-<div class="memproto">
-      <table class="memname">
-        <tr>
-          <td class="memname">void CMFCApplication1Doc::SetPowerParams </td>
-          <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>p0</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>k0</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>p1</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>k1</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>n_min</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>n_max</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">int</td>          <td class="paramname"><span class="paramname"><em>n_step</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>alpha</em></span>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype"><a class="el" href="_enums_8h.html#a7da852184af3d7ad89db5b8968999ebd">GenerationMethod</a></td>          <td class="paramname"><span class="paramname"><em>method</em></span>&#160;)</td>
-        </tr>
-      </table>
-</div><div class="memdoc">
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" loading="lazy" frameborder="0" src="class_c_m_f_c_application1_doc_a3c20c8d2b1d7a8a6e9e9f4274d83386f_cgraph.svg" width="378" height="78"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-
-</div>
-</div>
 <a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Member Data Documentation</h2>
 <a id="a663795985b5f180b88c97124b6277c63" name="a663795985b5f180b88c97124b6277c63"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a663795985b5f180b88c97124b6277c63">&#9670;&#160;</a></span>Alpha</h2>
@@ -1473,7 +1296,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double CMFCApplication1Doc::Alpha</td>
+          <td class="memname">double CMFCApplication1Doc::Alpha {}</td>
         </tr>
       </table>
   </td>
@@ -1495,7 +1318,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int CMFCApplication1Doc::BinN_max</td>
+          <td class="memname">int CMFCApplication1Doc::BinN_max {}</td>
         </tr>
       </table>
   </td>
@@ -1517,7 +1340,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int CMFCApplication1Doc::BinN_min</td>
+          <td class="memname">int CMFCApplication1Doc::BinN_min {}</td>
         </tr>
       </table>
   </td>
@@ -1539,7 +1362,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">int CMFCApplication1Doc::BinN_step</td>
+          <td class="memname">int CMFCApplication1Doc::BinN_step {}</td>
         </tr>
       </table>
   </td>
@@ -1671,7 +1494,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double* CMFCApplication1Doc::m_p_levels</td>
+          <td class="memname">double* CMFCApplication1Doc::m_p_levels {}</td>
         </tr>
       </table>
   </td>
@@ -1693,7 +1516,7 @@ Here is the call graph for this function:</div>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">double* CMFCApplication1Doc::m_power</td>
+          <td class="memname">double* CMFCApplication1Doc::m_power {}</td>
         </tr>
       </table>
   </td>

@@ -1,0 +1,10 @@
+<map id="SampleBernulli::Simulate" name="SampleBernulli::Simulate">
+<area shape="rect" id="Node000001" title=" " alt="" coords="314,31,481,57"/>
+<area shape="rect" id="Node000002" href="$_console_application1_8cpp.html#a91592fe64ef859b98f03adf82c529f7d" title=" " alt="" coords="106,5,262,32"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="296,32,263,31,263,25,301,32"/>
+<area shape="rect" id="Node000004" href="$_console_application1_8cpp.html#a145bfda42dd72eee8b8a07c1b39de063" title=" " alt="" coords="103,56,266,83"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="301,55,267,62,266,57,296,56"/>
+<area shape="rect" id="Node000003" href="$_console_application1_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,31,55,57"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="89,36,56,43,54,37,93,32"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="85,55,55,51,55,45,90,52"/>
+</map>

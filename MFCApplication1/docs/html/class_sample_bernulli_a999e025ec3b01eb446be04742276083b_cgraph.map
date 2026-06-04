@@ -1,7 +1,10 @@
 <map id="SampleBernulli::Simulate" name="SampleBernulli::Simulate">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5,31,173,57"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,56,173,83"/>
 <area shape="rect" id="Node000002" href="$class_sample.html#a343b2a797d21300a09f3d081ed340499" title=" " alt="" coords="222,5,370,32"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,31,209,29,204,30,173,36"/>
-<area shape="rect" id="Node000003" href="$class_sample.html#a0aa2a082d4575ee0a87b191880e3561c" title=" " alt="" coords="221,56,372,83"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="173,52,208,58,203,58,173,57"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="146,53,226,35,221,38,148,58"/>
+<area shape="rect" id="Node000003" href="$_sample_8h.html#ae8de261cfacb1706ee265822e66b2c20" title=" " alt="" coords="420,81,462,108"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="173,73,406,90,403,94,173,78"/>
+<area shape="rect" id="Node000004" href="$class_sample.html#a0aa2a082d4575ee0a87b191880e3561c" title=" " alt="" coords="221,107,372,133"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="147,81,226,102,221,103,147,86"/>
+<area shape="poly" id="edge4_Node000004_Node000003" title=" " alt="" coords="372,104,402,101,407,101,373,109"/>
 </map>

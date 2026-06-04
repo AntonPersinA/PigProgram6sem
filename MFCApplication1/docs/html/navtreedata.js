@@ -25,33 +25,13 @@
 var NAVTREE =
 [
   [ "Биномиальное распределение", "index.html", [
-    [ "Classes", "annotated.html", [
-      [ "Class List", "annotated.html", "annotated_dup" ],
-      [ "Class Index", "classes.html", null ],
-      [ "Class Hierarchy", "hierarchy.html", "hierarchy" ],
-      [ "Class Members", "functions.html", [
-        [ "All", "functions.html", "functions_dup" ],
-        [ "Functions", "functions_func.html", null ],
-        [ "Variables", "functions_vars.html", null ]
-      ] ]
-    ] ],
-    [ "Files", "files.html", [
-      [ "File List", "files.html", "files_dup" ],
-      [ "File Members", "globals.html", [
-        [ "All", "globals.html", null ],
-        [ "Functions", "globals_func.html", null ],
-        [ "Variables", "globals_vars.html", null ],
-        [ "Enumerations", "globals_enum.html", null ],
-        [ "Macros", "globals_defs.html", null ]
-      ] ]
-    ] ]
+    [ "Биномиальное распределение - Анализ и проверка гипотез", "index.html", "index" ]
   ] ]
 ];
 
 var NAVTREEINDEX =
 [
-"_c_dialog_bin_8cpp.html",
-"class_c_power_param_dlg.html#a051ff865081a3e5166cd5a1abae61a61"
+"index.html"
 ];
 
 const SYNCONMSG = 'click to disable panel synchronization';

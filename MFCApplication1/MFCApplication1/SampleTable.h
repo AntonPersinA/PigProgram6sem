@@ -13,8 +13,8 @@
 class SampleTable : public Sample
 {
 public:
-    SampleTable();
-    SampleTable(int size, const Distribution& dist);
+    SampleTable(std::mt19937& gen);
+    SampleTable(int size, const Distribution& dist, std::mt19937& gen);
     virtual ~SampleTable();
 
     SampleTable(const SampleTable& other);
