@@ -181,12 +181,19 @@ void Chi2Histogram::MergeBins()
         sumEmp += m_empiricalFreq[i];
         sumTheor += m_theoreticalFreq[i];
 
-        if (sumTheor >= MIN_FREQ || i == m_numBins) {
+        if (sumTheor >= MIN_FREQ) {
             newEmpFreq[newCount] = (int)sumEmp;
             newTheorFreq[newCount] = sumTheor;
             ++newCount;
             sumEmp = 0;
             sumTheor = 0;
+        } else if (i == m_numBins - 1 && newCount != 1) {
+            newEmpFreq[newCount] = (int)sumEmp;
+            newTheorFreq[newCount] = sumTheor;
+        } else if (i == m_numBins - 1) {
+            newEmpFreq[newCount] = (int)sumEmp;
+            newTheorFreq[newCount] = sumTheor;
+            ++newCount;
         }
     }
 
@@ -202,7 +209,6 @@ void Chi2Histogram::MergeBins()
         m_empiricalFreq[i] = newEmpFreq[i];
         m_theoreticalFreq[i] = newTheorFreq[i];
     }
-
     delete[] newEmpFreq;
     delete[] newTheorFreq;
 }
